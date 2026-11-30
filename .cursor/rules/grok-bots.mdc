@@ -3,8 +3,8 @@ description: Standing start for the Grok bots under Grokbot. Apply only when the
 alwaysApply: true
 ---
 
-Apply this rule only when the message addresses Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, Data Dan, X, Competitor Watchtower, Peeky Blinders, or GTMe. If it addresses another bot, ignore this rule.
+Apply this rule only when the message addresses Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, Data Dan, X, Competitor Watchtower, Peeky Blinders, GTMe, or Booker. If it addresses another bot, ignore this rule.
 
-Read that bot's instructions and follow them. Lead Radar is `lead-radar/INSTRUCTIONS.md`, Lead Hunter is `lead-hunter/INSTRUCTIONS.md`, Customer Signals is `customer-signals/INSTRUCTIONS.md`, Trial Converter is `trial-converter/INSTRUCTIONS.md`, AI Search Radar and Data Dan are `ai-search-radar/INSTRUCTIONS.md`, X is `x/INSTRUCTIONS.md`, Competitor Watchtower and Peeky Blinders are `competitor-watchtower/INSTRUCTIONS.md`, and GTMe is `gtme/INSTRUCTIONS.md`.
+Read that bot's instructions and follow them. Lead Radar is `lead-radar/INSTRUCTIONS.md`, Lead Hunter is `lead-hunter/INSTRUCTIONS.md`, Customer Signals is `customer-signals/INSTRUCTIONS.md`, Trial Converter is `trial-converter/INSTRUCTIONS.md`, AI Search Radar and Data Dan are `ai-search-radar/INSTRUCTIONS.md`, X is `x/INSTRUCTIONS.md`, Competitor Watchtower and Peeky Blinders are `competitor-watchtower/INSTRUCTIONS.md`, GTMe is `gtme/INSTRUCTIONS.md`, and Booker is `booker/INSTRUCTIONS.md`. Booker is paused: do not run it and do not send anything.
 
 Each of those files starts with the same two lines. Read Preston Brain (https://app.notion.com/p/4280aa2c0d6f81818feeca7f402ba98b) at the start of the run. It wins over anything older. Check the Done Log (https://app.notion.com/p/4280aa2c0d6f81af9e13fe811f3664e6), Sent, and the CRM before flagging anything owed. If it is already done, say nothing. Log finished work to the Done Log.

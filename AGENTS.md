@@ -1,6 +1,6 @@
 # Preston's bots
 
-A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, Grokbot, AI search grokbot, Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, Competitor Watchtower, GTMe). Follow only that bot's instructions.
+A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, Grokbot, AI search grokbot, Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, Competitor Watchtower, GTMe, Booker). Follow only that bot's instructions.
 
 ## Every run
 
@@ -26,8 +26,7 @@ When the request addresses one of these, read that bot's instructions and follow
 - X: `x/INSTRUCTIONS.md`
 - Competitor Watchtower (Peeky Blinders): `competitor-watchtower/INSTRUCTIONS.md`
 - GTMe: `gtme/INSTRUCTIONS.md`
-
-Booker is paused. Do not run it.
+- Booker (paused, do not run or send): `booker/INSTRUCTIONS.md`
 
 ## LinkedIn Engager
 
