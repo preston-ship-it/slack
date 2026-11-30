@@ -1,0 +1,12 @@
+---
+description: Standing start for every Grokbot run. Read Preston Brain first and use the Done Log.
+alwaysApply: true
+---
+
+Apply this on every run in this repo, whichever bot the message names.
+
+At the start of the run, read the Notion page Preston Brain (https://app.notion.com/p/4280aa2c0d6f81818feeca7f402ba98b), then Preston Rules (https://app.notion.com/p/4280aa2c0d6f8134a5a6f7b460da7164). Those pages win over anything older in this repo. Then read only the playbook for the bot the message names.
+
+Before telling Preston something is owed, check the Done Log (https://app.notion.com/p/4280aa2c0d6f81af9e13fe811f3664e6), his Gmail Sent folder, and the CRM deal status. If any of those show it is already done, say nothing.
+
+When you finish something for Preston, add one Done Log row: what, company or person, Done by (Grok bot), and a link.
