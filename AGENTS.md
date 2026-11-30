@@ -1,6 +1,6 @@
 # Preston's bots
 
-A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, Grokbot, AI search grokbot). Follow only that bot's instructions.
+A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, Grokbot, AI search grokbot, Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, Competitor Watchtower, GTMe). Follow only that bot's instructions.
 
 ## Every run
 
@@ -13,6 +13,21 @@ When you finish something for Preston, add one Done Log row: what, company or pe
 ## Grokbot
 
 When the request addresses Grokbot or AI search grokbot, read `grokbot/INSTRUCTIONS.md` and follow it. At the start of every run, read Preston Brain and Preston Rules before that file. Do not draft or send anything unless the request asks for that job.
+
+## Grok bots under Grokbot
+
+When the request addresses one of these, read that bot's instructions and follow them. Each file starts with the same two lines: read Preston Brain at the start of the run, and check the Done Log, Sent, and the CRM before flagging anything owed, then log finished work to the Done Log.
+
+- Lead Radar: `lead-radar/INSTRUCTIONS.md`
+- Lead Hunter: `lead-hunter/INSTRUCTIONS.md`
+- Customer Signals: `customer-signals/INSTRUCTIONS.md`
+- Trial Converter: `trial-converter/INSTRUCTIONS.md`
+- AI Search Radar (Data Dan is merged here): `ai-search-radar/INSTRUCTIONS.md`
+- X: `x/INSTRUCTIONS.md`
+- Competitor Watchtower (Peeky Blinders): `competitor-watchtower/INSTRUCTIONS.md`
+- GTMe: `gtme/INSTRUCTIONS.md`
+
+Booker is paused. Do not run it.
 
 ## LinkedIn Engager
 

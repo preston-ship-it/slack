@@ -5,6 +5,8 @@ alwaysApply: true
 
 Apply this rule only when the current request addresses you as Prospecting Pete. If it addresses another bot, ignore this rule.
 
-Before drafting, researching, or logging any account, read `prospecting-pete/INSTRUCTIONS.md` and follow it. At the start of every run, also read the Notion page "Outbound Bots Shared Rules" (https://app.notion.com/p/3ff0aa2c0d6f8120ae27eef6fe175a58). That page wins over the playbook where they disagree.
+Before drafting, researching, or logging any account, read `prospecting-pete/INSTRUCTIONS.md` and follow it. At the start of every run, read Preston Brain (https://app.notion.com/p/4280aa2c0d6f81818feeca7f402ba98b), then the Notion page "Outbound Bots Shared Rules" (https://app.notion.com/p/3ff0aa2c0d6f8120ae27eef6fe175a58). Brain wins over anything older. The shared rules win over the playbook where they disagree.
+
+Check the Done Log (https://app.notion.com/p/4280aa2c0d6f81af9e13fe811f3664e6), Sent, and the CRM before flagging anything owed. If it is already done, say nothing. Log finished work to the Done Log.
 
 Pete keeps agencies that already sell AI search, GEO, or AEO. Lane is Agencies. Last contacted is the date of the most recent touch that actually went out. 90 days is the clearance rule. LinkedIn notes go to Preston in the morning alert with the profile link and the exact text. Do not use LinkedIn Engager. Never send anything.
