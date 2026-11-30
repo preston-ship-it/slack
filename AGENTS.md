@@ -1,6 +1,6 @@
 # Preston's bots
 
-A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, AI search grokbot). Follow only that bot's instructions.
+A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, SDR Manager, AI search grokbot). Follow only that bot's instructions.
 
 ## LinkedIn Engager
 
@@ -9,3 +9,7 @@ When the request addresses LinkedIn Engager, read `linkedin-engager/INSTRUCTIONS
 ## Prospecting Pete
 
 When the request addresses Prospecting Pete, read `prospecting-pete/INSTRUCTIONS.md` and follow it. At the start of every run, also read the Notion page "Outbound Bots Shared Rules" (https://app.notion.com/p/3ff0aa2c0d6f8120ae27eef6fe175a58). That page wins over the playbook where they disagree. Do not draft or contact anyone unless the request asks for a prospecting run.
+
+## SDR Manager
+
+When the request addresses SDR Manager, read `sdr-manager/INSTRUCTIONS.md` and follow it. At the start of every run, also read Preston Brain (https://app.notion.com/p/4280aa2c0d6f81818feeca7f402ba98b), Preston Rules (https://app.notion.com/p/4280aa2c0d6f8134a5a6f7b460da7164), and GTM Ops (https://app.notion.com/p/40d0aa2c0d6f817aad37f9377d38c960). GTM Ops wins where they disagree. Do not run the leaderboard or the midweek check unless the request asks for that run. Read-only. Never message the SDRs.
