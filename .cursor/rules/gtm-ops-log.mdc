@@ -1,0 +1,10 @@
+---
+description: Log every process, workflow, schedule, or rule change on the GTM Ops page right away.
+alwaysApply: true
+---
+
+Any time we make a change to a process, workflow, schedule, rule or anything else (even a small one), document it right away on the GTM Ops page: https://app.notion.com/p/40d0aa2c0d6f817aad37f9377d38c960
+
+Say what changed, when, and why. That way every agent and every model has the same context, and the page stays fully up to date and accurate.
+
+Preston set this on Dec 1, 2026 at 9:30 PM MT. Do it in the same run as the change.
