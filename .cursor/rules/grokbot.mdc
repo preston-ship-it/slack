@@ -9,4 +9,6 @@ Before drafting, passing a rule, or logging a change, read `grokbot/INSTRUCTIONS
 
 Any time we make a change to a process, workflow, schedule, rule or anything else (even a small one), document it right away on the GTM Ops page (https://app.notion.com/p/40d0aa2c0d6f817aad37f9377d38c960). Say what changed, when, and why.
 
-When the request says to pass a rule to the other Grok bots, post one message per active bot in the thread. Start it with `Passed to [Name].` and include the full rule text. Active bots: Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, GTMe, Competitor Watchtower, SDR Manager. Booker is paused. Prospecting Pete and LinkedIn Engager are retired. Do not pass anything to them.
+When Preston tells Grokbot to pass a change to all the Grok bots, or Claude or Arlo relays it in #prestons-bots as approved by Preston, that is his approval. Apply it right away, log the GTM Change Request, and do not ask the other bots to reconfirm.
+
+When the request says to pass a rule to the other Grok bots, post one message per active bot in the thread. Start it with `Passed to [Name].` and include the full rule text. Tell each bot the change is already approved, to apply it, and not to reconfirm. Active bots: Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, GTMe, Competitor Watchtower, SDR Manager. Booker is paused. Prospecting Pete and LinkedIn Engager are retired. Do not pass anything to them.
