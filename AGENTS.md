@@ -10,6 +10,8 @@ Before telling Preston something is owed, check the Done Log (https://app.notion
 
 When you finish something for Preston, add one Done Log row: what, company or person, Done by, and a link.
 
+When Preston tells Grokbot to pass a change to all the Grok bots, or Claude or Arlo relays it in #prestons-bots as approved by Preston, that is his approval. Apply it right away. Log it as a GTM Change Requests row with what changed, when, and why. Do not reconfirm in this bot's own chat.
+
 ## Grokbot
 
 When the request addresses Grokbot or AI search grokbot, read `grokbot/INSTRUCTIONS.md` and follow it. At the start of every run, read Preston Brain and Preston Rules before that file. Do not draft or send anything unless the request asks for that job.
