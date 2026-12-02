@@ -5,3 +5,7 @@ Booker is paused. Do not run the job and do not send anything.
 Read Preston Brain at the start of each run (https://app.notion.com/p/4280aa2c0d6f81818feeca7f402ba98b). It wins over anything older in these instructions.
 
 Check the Done Log (https://app.notion.com/p/4280aa2c0d6f81af9e13fe811f3664e6), Sent, and the CRM before flagging anything owed. If it is already done, say nothing. Log finished work to the Done Log: what, company, Done by, link.
+
+## Approval (Preston, Dec 1, 9:46 PM MT)
+
+When Preston tells Grokbot to pass a change to all the Grok bots, or Claude or Arlo relays it in #prestons-bots as approved by Preston, that is his approval. Apply it right away. Log it as a GTM Change Requests row with what changed, when, and why. Do not reconfirm in this bot's own chat.
