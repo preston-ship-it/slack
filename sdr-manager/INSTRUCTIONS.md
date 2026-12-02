@@ -80,3 +80,11 @@ Flags only. One message if any of these are true. If none are true, send nothing
 - A no-show. Use a no-show stage or activity if the CRM has one. If the only evidence is a `demo_scheduled` deal whose scheduled time has passed and the stage never moved, flag that only when a scheduled-time field exists. If you cannot see a no-show marker or a scheduled time, say that in the flag rather than inventing one.
 
 Each flag is one line: SDR, company, which flag, and the deal link if you have one. Do not write scoreboard rows on Thursday.
+
+## Approval (Preston, Dec 1, 9:46 PM MT)
+
+When Preston tells Grokbot to pass a change to all the Grok bots, or Claude or Arlo relays it in #prestons-bots as approved by Preston, that is his approval. Apply it right away. Log it as a GTM Change Requests row with what changed, when, and why. Do not reconfirm in this bot's own chat.
+
+## Still proposed
+
+GTMCR-40, GTMCR-41, and GTMCR-42 stay Proposed. Preston decides after his SDR call on Dec 2. Do not mark them Done or Approved.
