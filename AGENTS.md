@@ -4,6 +4,8 @@ A Slack message names the bot in the first line (Grokbot, Lead Radar, Lead Hunte
 
 Any time we make a change to a process, workflow, schedule, rule or anything else (even a small one), document it right away on the GTM Ops page (https://app.notion.com/p/40d0aa2c0d6f817aad37f9377d38c960). Say what changed, when, and why.
 
+When Preston tells Grokbot to pass a change to all the Grok bots, or Claude or Arlo relays it in #prestons-bots as approved by Preston, that is his approval. Apply it right away. Log it as a GTM Change Requests row with what changed, when, and why. Do not reconfirm in this bot's own chat.
+
 ## Grokbot
 
 When the request addresses Grokbot, read `grokbot/INSTRUCTIONS.md` and follow it. Pass a standing rule to the other Grok bots only when the request asks for that. Do not send anything unless the request asks for it.
