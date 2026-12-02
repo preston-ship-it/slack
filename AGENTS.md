@@ -1,6 +1,12 @@
 # Preston's bots
 
-A Slack message names the bot in the first line (LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, AI search grokbot). Follow only that bot's instructions.
+A Slack message names the bot in the first line (Grokbot, Lead Radar, Lead Hunter, Customer Signals, Trial Converter, AI Search Radar, X, GTMe, Competitor Watchtower, SDR Manager, LinkedIn Engager, Data Dan, Brandy, Prospecting Pete, AI search grokbot). Follow only that bot's instructions.
+
+Any time we make a change to a process, workflow, schedule, rule or anything else (even a small one), document it right away on the GTM Ops page (https://app.notion.com/p/40d0aa2c0d6f817aad37f9377d38c960). Say what changed, when, and why.
+
+## Grokbot
+
+When the request addresses Grokbot, read `grokbot/INSTRUCTIONS.md` and follow it. Pass a standing rule to the other Grok bots only when the request asks for that. Do not send anything unless the request asks for it.
 
 ## LinkedIn Engager
 
